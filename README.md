@@ -1,5 +1,9 @@
 # The World Today — Saturday 5 December 2026
 
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/terravexa/news-image-04/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/terravexa/news-image-04/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+
 An entry for make.fun's **"Sum up 5 December's world news in one image"**
 competition: a one-page newspaper front page that sums up the world news of
 Saturday 5 December 2026 in a single 1024×1024 image.
